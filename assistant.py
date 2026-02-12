@@ -52,8 +52,7 @@ def test_microphone_detailed():
         with sr.Microphone() as source:
             print(f"   - Microphone initialized: ✓")
             print(f"   - Energy threshold: {listener.energy_threshold}")
-            
-            # Get ambient noise level
+           
             print(f"   - Measuring ambient noise (be quiet)...")
             listener.adjust_for_ambient_noise(source, duration=1)
             print(f"   - Adjusted energy threshold: {listener.energy_threshold}")
