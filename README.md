@@ -151,7 +151,6 @@ ai-super-assistant/
 - CPU: Any modern processor
 - RAM: 512MB minimum
 - Storage: ~100MB for dependencies
-- OS: Linux (optimized for GNOME desktop)
 
 ## Limitations
 
