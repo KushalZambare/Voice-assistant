@@ -65,8 +65,8 @@ The assistant will:
 - "Exit" / "Stop" / "Quit" / "Bye" → Shuts down the assistant
 
 ### Time & Date
-- "What time is it?" → Provides current time
-- "What's the date?" → Provides current date
+- "What time is it?" → Provides current time.
+- "What's the date?" → Provides current date.
 
 ### Music & Media
 - "Play [song name]" → Opens YouTube with song search
